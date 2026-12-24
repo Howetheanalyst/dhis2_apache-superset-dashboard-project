@@ -1,6 +1,7 @@
+*.db
+*.pdf
+*.docx
 .env
-venv/
-.venv/
-__pycache__/
-*.pyc
-.vscode/
+superset_config.py
+.Rhistory
+.RData

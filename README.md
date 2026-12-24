@@ -1,33 +1,18 @@
+# HIC Data Analyst Take-Home Assignment
+Candidate: Wodoblita Howe
 
-## 1. Project Overview
+## Overview
+DHIS2 demo data (malaria, maternal health, immunisation), cleaned with SQL
+and shown in an Apache Superset dashboard.
 
-The DHIS2 – Apache Superset Dashboard Project is designed to support health information data management, analysis, and visualization through an integrated data workflow.
+## Tools
+DHIS2 Data Visualizer, SQLite, Apache Superset
 
-The project uses DHIS2 as the primary source of health information data. Datasets are downloaded from DHIS2 in CSV format, imported into a SQL database, cleaned, validated, and transformed using SQL queries. The processed datasets are then connected to Apache Superset for interactive dashboard development and reporting.
+## How to reproduce
+From the repository root: sqlite3 hic.db < task2/cleaning_and_analysis.sql
 
-The project aims to improve routine health data analysis, strengthen data quality, monitor health program performance, and support evidence-based decision-making.
+## Known limitations
+- TO COMPLETE
 
-## 2. Project Objectives
-
-- Extract health information datasets from DHIS2 in CSV format.
-- Import downloaded CSV files into a SQL database.
-- Clean and standardize datasets using SQL.
-- Validate data completeness, consistency, and accuracy.
-- Transform and aggregate datasets for analysis.
-- Connect cleaned SQL tables or views to Apache Superset.
-- Develop interactive health information dashboards.
-- Support routine monitoring and performance reporting.
-
-## 3. Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| DHIS2 | Primary health information data source |
-| CSV | Data export and exchange format |
-| SQL / MySQL | Data cleaning, transformation, and storage |
-| Python | Supporting automation and data processing where needed |
-| Apache Superset | Data visualization and dashboard development |
-| Docker | Superset deployment and container management |
-| Git & GitHub | Version control and project documentation |
-| Visual Studio Code | Development environment |
-| Ubuntu | Development environment |
+## Use of AI tools
+DESCRIBE WHAT YOU USED AND HOW
